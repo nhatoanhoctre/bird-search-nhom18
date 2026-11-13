@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.26818888888888887,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9988815244407622,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ee24cdcba801a09904c54c6f85c6352df718459c824f1787845fcb665db587c0",
+  "source_relative": "014.Indigo_Bunting\\Indigo_Bunting_0002_12163_lat.jpg",
+  "width": 300,
+  "height": 300
+}

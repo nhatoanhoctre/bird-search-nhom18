@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.17676666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9970519977419557,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "bd01a38ef7c64eae21cabb9e904562064ee1c6583bbb3cf466dc21bb771c1dcf",
+  "source_relative": "176.Prairie_Warbler\\Prairie_Warbler_0105_172982.jpg",
+  "width": 300,
+  "height": 300
+}

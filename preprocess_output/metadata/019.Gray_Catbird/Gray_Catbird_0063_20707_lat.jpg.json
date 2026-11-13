@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.25716666666666665,
+  "components_ge30px": 2,
+  "configuration_iou": 0.7235243429556226,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "68b876367c35dfe4cd91256f0526e1407128611a2f9d30d5a9293410cab4621f",
+  "source_relative": "019.Gray_Catbird\\Gray_Catbird_0063_20707_lat.jpg",
+  "width": 300,
+  "height": 300
+}

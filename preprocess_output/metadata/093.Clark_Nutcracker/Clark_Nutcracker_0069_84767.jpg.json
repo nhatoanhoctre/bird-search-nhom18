@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.13052222222222223,
+  "components_ge30px": 1,
+  "configuration_iou": 0.992880752606153,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "067a957355c47c309c65e45c27534aeda58b9045c208b0dfdbd89cd19e62cd59",
+  "source_relative": "093.Clark_Nutcracker\\Clark_Nutcracker_0069_84767.jpg",
+  "width": 300,
+  "height": 300
+}

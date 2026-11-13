@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.1532777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9822399420079739,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c3ba50e5bca47e8c0ff61c623154593f8727c52445af7e3ea412f0d69ab90c83",
+  "source_relative": "040.Olive_sided_Flycatcher\\Olive_Sided_Flycatcher_0067_30749_lat.jpg",
+  "width": 300,
+  "height": 300
+}

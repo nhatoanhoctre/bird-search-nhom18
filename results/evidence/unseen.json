@@ -1,0 +1,129 @@
+{
+  "case": "unseen",
+  "original_name": "Crested_Auklet_0006_1813.jpg",
+  "query_path": "results/query_images/89112e63e085_unseen_Crested_Auklet_0006_1813.png",
+  "query_sha256": "89112e63e085e345673b60fc28ec0934401ac0e16f466f231ba0ee60e6356e9f",
+  "label": "005.Crested_Auklet",
+  "source": "data/raw/005.Crested_Auklet/Crested_Auklet_0006_1813.jpg",
+  "CUB_image_id": 239,
+  "preprocessing": {
+    "original_size": [
+      500,
+      400
+    ],
+    "bbox": [
+      204.0,
+      60.0,
+      152.0,
+      281.0
+    ],
+    "crop_box": [
+      97,
+      18,
+      462,
+      383
+    ],
+    "margin": 0.15,
+    "target_size": [
+      300,
+      300
+    ],
+    "mirrored": false
+  },
+  "dimension": 1460,
+  "norm": 1.0,
+  "first_values": [
+    0.00032358464713426585,
+    0.0011937896868851729,
+    0.0014190192265854079,
+    0.00031773452921997407,
+    3.4003810376821155e-05,
+    1.5356559525016007e-05,
+    2.9250589571459063e-06,
+    3.656323696432383e-06,
+    3.2906913267891444e-06,
+    0.0,
+    2.19379421785943e-06,
+    3.656323696432383e-07
+  ],
+  "extract_seconds": 49.8806259999983,
+  "warnings": [
+    "GrabCut requires review: fragmented_mask"
+  ],
+  "protocol": "new_species_absent_from_entire_1016_image_dataset",
+  "results": [
+    {
+      "rank": 1,
+      "image_id": 244,
+      "path": "dataset/054.Blue_Grosbeak/Blue_Grosbeak_0094_36995.jpg",
+      "label": "054.Blue_Grosbeak",
+      "similarity": 0.9930944904900076,
+      "distance": 0.006905509509992358,
+      "contributions": {
+        "Màu sắc": 0.9786846653891753,
+        "Kết cấu": 0.002236656334316954,
+        "Hình dạng": 0.012059353999158171,
+        "Không gian": 0.00011381476735754147
+      }
+    },
+    {
+      "rank": 2,
+      "image_id": 596,
+      "path": "dataset/110.Geococcyx/Geococcyx_0106_104216.jpg",
+      "label": "110.Geococcyx",
+      "similarity": 0.9910327098474443,
+      "distance": 0.008967290152555707,
+      "contributions": {
+        "Màu sắc": 0.9750966705499201,
+        "Kết cấu": 0.005044083968929164,
+        "Hình dạng": 0.010830068010686224,
+        "Không gian": 6.188731790898349e-05
+      }
+    },
+    {
+      "rank": 3,
+      "image_id": 594,
+      "path": "dataset/110.Geococcyx/Geococcyx_0091_104301.jpg",
+      "label": "110.Geococcyx",
+      "similarity": 0.9902980165436633,
+      "distance": 0.00970198345633666,
+      "contributions": {
+        "Màu sắc": 0.9756106426903791,
+        "Kết cấu": 0.0035126023987314394,
+        "Hình dạng": 0.011083498488293325,
+        "Không gian": 9.127296625951532e-05
+      }
+    },
+    {
+      "rank": 4,
+      "image_id": 512,
+      "path": "dataset/093.Clark_Nutcracker/Clark_Nutcracker_0069_84767_lat.jpg",
+      "label": "093.Clark_Nutcracker",
+      "similarity": 0.9898664574326559,
+      "distance": 0.010133542567344112,
+      "contributions": {
+        "Màu sắc": 0.9741426357100041,
+        "Kết cấu": 0.0034626635035736293,
+        "Hình dạng": 0.01212657466640937,
+        "Không gian": 0.00013458355266895522
+      }
+    },
+    {
+      "rank": 5,
+      "image_id": 746,
+      "path": "dataset/135.Bank_Swallow/Bank_Swallow_0020_129747.jpg",
+      "label": "135.Bank_Swallow",
+      "similarity": 0.9879342830609963,
+      "distance": 0.012065716939003712,
+      "contributions": {
+        "Màu sắc": 0.9726222078003814,
+        "Kết cấu": 0.0041514397940816666,
+        "Hình dạng": 0.011053321314896773,
+        "Không gian": 0.00010731415163655932
+      }
+    }
+  ],
+  "search_seconds": 0.0021104999977978878,
+  "gallery_size": 891,
+  "query_id": 1
+}

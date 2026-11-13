@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.21042222222222223,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9799710174930132,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "70c3d7ec765ef49a4341187489540df544529991a7be75917f254bb7239f9680",
+  "source_relative": "034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0080_27108_lat.jpg",
+  "width": 300,
+  "height": 300
+}

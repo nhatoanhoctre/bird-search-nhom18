@@ -1,0 +1,102 @@
+{
+  "query_path": "dataset/063.Ivory_Gull/Ivory_Gull_0018_49988_lat.jpg",
+  "query_id": 331,
+  "label": "063.Ivory_Gull",
+  "results": [
+    {
+      "rank": 1,
+      "image_id": 301,
+      "path": "dataset/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0066_44669.jpg",
+      "label": "060.Glaucous_winged_Gull",
+      "similarity": 0.9945665117448124,
+      "distance": 0.005433488255187635,
+      "contributions": {
+        "Màu sắc": 0.9836762189325333,
+        "Kết cấu": 0.0070212942509631695,
+        "Hình dạng": 0.0037651978792972753,
+        "Không gian": 0.00010380068201855922
+      }
+    },
+    {
+      "rank": 2,
+      "image_id": 341,
+      "path": "dataset/063.Ivory_Gull/Ivory_Gull_0098_49810_lat.jpg",
+      "label": "063.Ivory_Gull",
+      "similarity": 0.9933748370469451,
+      "distance": 0.0066251629530549305,
+      "contributions": {
+        "Màu sắc": 0.9836076816600874,
+        "Kết cấu": 0.005600788983918823,
+        "Hình dạng": 0.00408888477840888,
+        "Không gian": 7.748162452911442e-05
+      }
+    },
+    {
+      "rank": 3,
+      "image_id": 339,
+      "path": "dataset/063.Ivory_Gull/Ivory_Gull_0093_49052_lat.jpg",
+      "label": "063.Ivory_Gull",
+      "similarity": 0.9926065751822216,
+      "distance": 0.007393424817778382,
+      "contributions": {
+        "Màu sắc": 0.9788370747185526,
+        "Kết cấu": 0.006985852157772671,
+        "Hình dạng": 0.006703764972038559,
+        "Không gian": 7.988333385762952e-05
+      }
+    },
+    {
+      "rank": 4,
+      "image_id": 336,
+      "path": "dataset/063.Ivory_Gull/Ivory_Gull_0035_49523.jpg",
+      "label": "063.Ivory_Gull",
+      "similarity": 0.991936358444426,
+      "distance": 0.008063641555574041,
+      "contributions": {
+        "Màu sắc": 0.9816131152577398,
+        "Kết cấu": 0.008750966640635396,
+        "Hình dạng": 0.001467093358349697,
+        "Không gian": 0.00010518318770058206
+      }
+    },
+    {
+      "rank": 5,
+      "image_id": 322,
+      "path": "dataset/062.Herring_Gull/Herring_Gull_0106_46930.jpg",
+      "label": "062.Herring_Gull",
+      "similarity": 0.9904407773762661,
+      "distance": 0.009559222623733876,
+      "contributions": {
+        "Màu sắc": 0.986857371929529,
+        "Kết cấu": 0.004881188419866489,
+        "Hình dạng": -0.0013631023986153887,
+        "Không gian": 6.531942548615536e-05
+      }
+    }
+  ],
+  "search_seconds": 0.0020169000017631333,
+  "relevant_in_gallery": 19,
+  "P1": 0.0,
+  "P5": 0.6,
+  "R5": 0.15789473684210525,
+  "AP5": 0.3833333333333333,
+  "case": "good",
+  "dimension": 1460,
+  "norm": 0.9999999999999999,
+  "gallery_size": 891,
+  "first_values": [
+    0.00046034942462994094,
+    4.472713159756813e-05,
+    0.0001830935211596356,
+    0.0003430387900012316,
+    0.0004035904330704539,
+    0.0003599095501652266,
+    0.0001634763581782461,
+    1.5562949298569028e-05,
+    2.2363565798784065e-05,
+    2.6156217308519374e-07,
+    1.3078108654259687e-07,
+    1.3078108654259686e-06
+  ],
+  "protocol": "held_out_cached_vector"
+}

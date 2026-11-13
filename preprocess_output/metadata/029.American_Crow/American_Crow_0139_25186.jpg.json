@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.22523333333333334,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9462739932254423,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0b18257cf849a5075fa579e9e3b20ed6a2451d470ddfb8b64d52f7ac39175195",
+  "source_relative": "029.American_Crow\\American_Crow_0139_25186.jpg",
+  "width": 300,
+  "height": 300
+}

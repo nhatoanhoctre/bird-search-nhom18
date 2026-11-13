@@ -1,0 +1,17 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "large_foreground",
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.7756777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.26165413533834586,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "419245dfc0165923418faa79964a20a50a2f992f32b021bcb831ada2d3644a06",
+  "source_relative": "173.Orange_crowned_Warbler\\Orange_Crowned_Warbler_0018_168126_lat.jpg",
+  "width": 300,
+  "height": 300
+}

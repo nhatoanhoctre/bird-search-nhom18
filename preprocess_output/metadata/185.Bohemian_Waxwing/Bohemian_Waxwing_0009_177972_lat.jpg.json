@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.12672222222222224,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9885197425639242,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "f9e1fc65cdd0b103048e5ce5b1d00b49ee39a7b494bb25ce0b3d20f5b003a82e",
+  "source_relative": "185.Bohemian_Waxwing\\Bohemian_Waxwing_0009_177972_lat.jpg",
+  "width": 300,
+  "height": 300
+}

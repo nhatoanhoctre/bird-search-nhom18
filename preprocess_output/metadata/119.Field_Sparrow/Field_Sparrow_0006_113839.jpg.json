@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.2112888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.8236144578313253,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ec46155e1e6776013e934c2a425c6ca83c31a732fc907fbed7f2277263dd8944",
+  "source_relative": "119.Field_Sparrow\\Field_Sparrow_0006_113839.jpg",
+  "width": 300,
+  "height": 300
+}

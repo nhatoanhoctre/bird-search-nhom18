@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.20642222222222223,
+  "components_ge30px": 3,
+  "configuration_iou": 0.9910963312593863,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "9d3727a622b5581754fdb9b584842ce41f9cc8499f461689d483274fada95a4a",
+  "source_relative": "084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0066_795419.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2738555555555556,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9641393858261328,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b417c4fd30dba1b10bb1bd5c0f94f3ab85f2286af0cad8fb1eefcc12e09acd32",
+  "source_relative": "037.Acadian_Flycatcher\\Acadian_Flycatcher_0013_29232.jpg",
+  "width": 300,
+  "height": 300
+}

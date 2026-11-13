@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.16412222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9436328377504848,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "2bc64265396578b29727ea909a5aab76cd71d27cd643affee58733f93f98f162",
+  "source_relative": "056.Pine_Grosbeak\\Pine_Grosbeak_0049_38380_lat.jpg",
+  "width": 300,
+  "height": 300
+}

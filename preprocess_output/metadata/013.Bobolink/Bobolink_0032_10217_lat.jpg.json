@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.21832222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9530139254065635,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ab03d71200dd92526c1dd7384f8b157cf3698d7481bb0b5a616691c2cf7ef122",
+  "source_relative": "013.Bobolink\\Bobolink_0032_10217_lat.jpg",
+  "width": 300,
+  "height": 300
+}

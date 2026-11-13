@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.3123222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9146218370401309,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b703fd3027b231071e43534f3b14799da57439657a98fefd89fcce5c056a5f6d",
+  "source_relative": "151.Black_capped_Vireo\\Black_Capped_Vireo_0036_797475.jpg",
+  "width": 300,
+  "height": 300
+}

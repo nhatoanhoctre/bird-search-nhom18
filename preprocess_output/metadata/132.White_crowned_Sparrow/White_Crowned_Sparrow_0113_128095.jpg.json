@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "small_foreground"
+  ],
+  "foreground_ratio": 0.00011111111111111112,
+  "components_ge30px": 0,
+  "configuration_iou": 0.9090909090909091,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "6a6b1a0158dcee2616ea251baf9cbfb29ee85a8ca91b0eacdea65dfb4fcb2a70",
+  "source_relative": "132.White_crowned_Sparrow\\White_Crowned_Sparrow_0113_128095.jpg",
+  "width": 300,
+  "height": 300
+}

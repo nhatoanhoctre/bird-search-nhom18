@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.4934,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9647344953384678,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "273e72d5972ca823cbe809de521ea6e3834f356a93b9fb50750cfe0871e89fac",
+  "source_relative": "075.Green_Jay\\Green_Jay_0059_65586.jpg",
+  "width": 300,
+  "height": 300
+}

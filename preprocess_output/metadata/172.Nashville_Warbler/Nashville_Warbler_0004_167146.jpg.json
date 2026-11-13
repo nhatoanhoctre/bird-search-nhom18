@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.3068222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9336819329246303,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c3109d3716c5799cbf1ed53492b0498e2a448c7d1615a7f7c67248ecdbce10e4",
+  "source_relative": "172.Nashville_Warbler\\Nashville_Warbler_0004_167146.jpg",
+  "width": 300,
+  "height": 300
+}

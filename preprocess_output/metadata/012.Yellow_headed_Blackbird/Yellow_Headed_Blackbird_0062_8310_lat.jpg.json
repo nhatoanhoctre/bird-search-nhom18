@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.14073333333333332,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9985799936888609,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "8a4f2225d0108aff78a033dcdde7386e3473f5e2dd1d08ce484a56df13a195b4",
+  "source_relative": "012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0062_8310_lat.jpg",
+  "width": 300,
+  "height": 300
+}

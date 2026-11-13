@@ -1,0 +1,27 @@
+{
+  "original_size": [
+    500,
+    406
+  ],
+  "bbox": [
+    5.0,
+    98.0,
+    382.0,
+    282.0
+  ],
+  "crop_box": [
+    0,
+    0,
+    406,
+    406
+  ],
+  "margin": 0.15,
+  "target_size": [
+    300,
+    300
+  ],
+  "mirrored": true,
+  "original_name": "01_anh_goc_500x406.jpg",
+  "source_path": "runtime/prepared/5ca90c24a0a84c4cb4c229d2ce3f9ce8.jpg",
+  "prepared_path": "runtime/prepared/5ca90c24a0a84c4cb4c229d2ce3f9ce8.normalized.png"
+}

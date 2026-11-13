@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.21156666666666665,
+  "components_ge30px": 3,
+  "configuration_iou": 0.994869915720044,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "18c851d1267dbabdb58059c9ca7ad96c52358db0780a6ff9b2f94a3f492ca5bc",
+  "source_relative": "085.Horned_Lark\\Horned_Lark_0004_73861.jpg",
+  "width": 300,
+  "height": 300
+}

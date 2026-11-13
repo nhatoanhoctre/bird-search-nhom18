@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.4424222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.43761297449287007,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "640f2e59c4d6068ccdaa768b06e9065365d36410baef0a3cc5048db24525215c",
+  "source_relative": "055.Evening_Grosbeak\\Evening_Grosbeak_0065_37296.jpg",
+  "width": 300,
+  "height": 300
+}

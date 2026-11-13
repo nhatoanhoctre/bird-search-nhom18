@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2725888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.8630720545277507,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b2cd0a658e233c3fa8086154360a95aeca7db5e155990cc4d10a3959212f9142",
+  "source_relative": "169.Magnolia_Warbler\\Magnolia_Warbler_0131_166197_lat.jpg",
+  "width": 300,
+  "height": 300
+}

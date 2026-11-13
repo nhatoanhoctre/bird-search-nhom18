@@ -1,0 +1,182 @@
+{
+  "query_path": "runtime/uploads/e2d8a03aff0a4464ba7d375f6fa74f84.normalized.png",
+  "query_sha256": "e5ae704f59f5b0ccfa39c210eb9a87f6c6ad184d1323d75e07f6df343d750028",
+  "dimension": 1460,
+  "norm": 0.9999999999999999,
+  "first_values": [
+    0.0002797024089874402,
+    0.00019725334778921457,
+    0.00016163421808051468,
+    0.00017398029092775328,
+    0.00010359348481016304,
+    7.279925713371732e-05,
+    3.604485635860468e-05,
+    1.7880519296000744e-05,
+    1.7454792646095965e-05,
+    4.541084265650983e-06,
+    2.0009152545524644e-05,
+    3.6896309658414237e-06
+  ],
+  "extract_seconds": 7.913265600000159,
+  "search_seconds": 0.0019374000003153924,
+  "gallery_size": 1008,
+  "results": [
+    {
+      "rank": 1,
+      "image_id": 157,
+      "path": "dataset/037.Acadian_Flycatcher/Acadian_Flycatcher_0038_795616.jpg",
+      "label": "037.Acadian_Flycatcher",
+      "similarity": 0.9943222110549607,
+      "distance": 0.0056777889450393415,
+      "contributions": {
+        "Màu sắc": 0.9710773040000599,
+        "Kết cấu": 0.016713990295678608,
+        "Hình dạng": 0.006457271969463123,
+        "Không gian": 7.364478975887969e-05
+      }
+    },
+    {
+      "rank": 2,
+      "image_id": 643,
+      "path": "dataset/119.Field_Sparrow/Field_Sparrow_0006_113839.jpg",
+      "label": "119.Field_Sparrow",
+      "similarity": 0.9927217288751772,
+      "distance": 0.007278271124822822,
+      "contributions": {
+        "Màu sắc": 0.9719158624214306,
+        "Kết cấu": 0.013669635907740143,
+        "Hình dạng": 0.007057142893260086,
+        "Không gian": 7.908765274656514e-05
+      }
+    },
+    {
+      "rank": 3,
+      "image_id": 346,
+      "path": "dataset/064.Ring_billed_Gull/Ring_Billed_Gull_0007_51430_lat.jpg",
+      "label": "064.Ring_billed_Gull",
+      "similarity": 0.9924680375418091,
+      "distance": 0.007531962458190877,
+      "contributions": {
+        "Màu sắc": 0.9720752995492122,
+        "Kết cấu": 0.016472149109908543,
+        "Hình dạng": 0.003850551022667563,
+        "Không gian": 7.00378600208497e-05
+      }
+    },
+    {
+      "rank": 4,
+      "image_id": 501,
+      "path": "dataset/091.Mockingbird/Mockingbird_0019_81296.jpg",
+      "label": "091.Mockingbird",
+      "similarity": 0.9919262877463584,
+      "distance": 0.008073712253641618,
+      "contributions": {
+        "Màu sắc": 0.9711571155081467,
+        "Kết cấu": 0.016272769728051712,
+        "Hình dạng": 0.00442627682799758,
+        "Không gian": 7.012568216172583e-05
+      }
+    },
+    {
+      "rank": 5,
+      "image_id": 817,
+      "path": "dataset/152.Blue_headed_Vireo/Blue_Headed_Vireo_0055_156247.jpg",
+      "label": "152.Blue_headed_Vireo",
+      "similarity": 0.9918708898347013,
+      "distance": 0.008129110165298714,
+      "contributions": {
+        "Màu sắc": 0.9743373024624833,
+        "Kết cấu": 0.010261560692740902,
+        "Hình dạng": 0.0072322104702209795,
+        "Không gian": 3.98162092559201e-05
+      }
+    }
+  ],
+  "query_id": 7,
+  "case": "live",
+  "original_name": "Ivory_Gull_0037_49068.jpg",
+  "original_path": "runtime/uploads/e2d8a03aff0a4464ba7d375f6fa74f84.jpg",
+  "preprocessing": {
+    "original_size": [
+      500,
+      333
+    ],
+    "oriented_size": [
+      500,
+      333
+    ],
+    "resized_size": [
+      300,
+      200
+    ],
+    "padding": [
+      0,
+      50,
+      0,
+      50
+    ],
+    "target_size": [
+      300,
+      300
+    ],
+    "method": "LANCZOS fit with white padding",
+    "mirrored": false,
+    "crop_box": null
+  },
+  "report_case": "landscape",
+  "source_file": "data/raw/063.Ivory_Gull/Ivory_Gull_0037_49068.jpg",
+  "source_label": "063.Ivory_Gull",
+  "source_not_in_gallery": true,
+  "same_label_top5": 0,
+  "http_status": 200,
+  "image_checks": [
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=runtime/uploads/e2d8a03aff0a4464ba7d375f6fa74f84.normalized.png"
+    },
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=dataset/037.Acadian_Flycatcher/Acadian_Flycatcher_0038_795616.jpg"
+    },
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=dataset/119.Field_Sparrow/Field_Sparrow_0006_113839.jpg"
+    },
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=dataset/064.Ring_billed_Gull/Ring_Billed_Gull_0007_51430_lat.jpg"
+    },
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=dataset/091.Mockingbird/Mockingbird_0019_81296.jpg"
+    },
+    {
+      "status": 200,
+      "size": [
+        300,
+        300
+      ],
+      "url": "/image?path=dataset/152.Blue_headed_Vireo/Blue_Headed_Vireo_0055_156247.jpg"
+    }
+  ]
+}

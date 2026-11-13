@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.18704444444444446,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9868662367627048,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "f1eb34d792a8d04917d1836ed7bc5b01a126439da6038e3df54aa5742b2d5e2d",
+  "source_relative": "128.Seaside_Sparrow\\Seaside_Sparrow_0047_796520.jpg",
+  "width": 300,
+  "height": 300
+}

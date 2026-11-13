@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.17455555555555555,
+  "components_ge30px": 2,
+  "configuration_iou": 0.964520779790635,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b91fec7fca618ba4c461c9d1897cb05bad6150a29e678669637cf4803c5e8ccd",
+  "source_relative": "054.Blue_Grosbeak\\Blue_Grosbeak_0031_37173_lat.jpg",
+  "width": 300,
+  "height": 300
+}

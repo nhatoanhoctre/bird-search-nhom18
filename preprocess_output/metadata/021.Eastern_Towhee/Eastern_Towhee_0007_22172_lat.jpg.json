@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.6594,
+  "components_ge30px": 3,
+  "configuration_iou": 0.5021002473809169,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "295baa2e6abbb453a612d2d36a051aebdab46d69d73fc049a9001c5e7fb652d9",
+  "source_relative": "021.Eastern_Towhee\\Eastern_Towhee_0007_22172_lat.jpg",
+  "width": 300,
+  "height": 300
+}

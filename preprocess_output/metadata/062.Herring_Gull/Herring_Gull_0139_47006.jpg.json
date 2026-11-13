@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.5932444444444445,
+  "components_ge30px": 1,
+  "configuration_iou": 0.8325717282193422,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a09c76fec8c4f927315ce01da15ed002370a249abbe99992b8b7dfc1b541dabb",
+  "source_relative": "062.Herring_Gull\\Herring_Gull_0139_47006.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.26145555555555555,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9576800509878903,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "daa1b904d86d910d8fdaa79e30daf822369ef5ef5daacbd24df2ed8137eafe2f",
+  "source_relative": "127.Savannah_Sparrow\\Savannah_Sparrow_0032_120109.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.12196666666666667,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9883825648414986,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b4f677f0876411db42f421bcccae8b73a5d025bf2d5cfc1c9adac2cfaf9a42a9",
+  "source_relative": "114.Black_throated_Sparrow\\Black_Throated_Sparrow_0043_107236.jpg",
+  "width": 300,
+  "height": 300
+}

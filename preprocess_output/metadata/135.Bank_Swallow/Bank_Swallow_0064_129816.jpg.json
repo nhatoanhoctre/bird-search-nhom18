@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.24637777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9793693693693694,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "788d6d38e041fdf13af4e14e46a692d0e85363ca9a1a86271327811a85094b02",
+  "source_relative": "135.Bank_Swallow\\Bank_Swallow_0064_129816.jpg",
+  "width": 300,
+  "height": 300
+}

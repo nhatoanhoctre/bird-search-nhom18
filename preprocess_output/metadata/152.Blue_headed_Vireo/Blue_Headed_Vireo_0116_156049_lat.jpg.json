@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2924222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9723498803600592,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "132561b3dcbae01ecacd64747aa4f3a69e9d7fbcfce7b722e9dadd4f81e08a32",
+  "source_relative": "152.Blue_headed_Vireo\\Blue_Headed_Vireo_0116_156049_lat.jpg",
+  "width": 300,
+  "height": 300
+}

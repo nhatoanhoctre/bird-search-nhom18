@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2648888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9816214430264734,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d5fefe4e2b338d67a53be2f56984e01d27fbf1d08f5e2d27f16d15eaea9c85af",
+  "source_relative": "180.Wilson_Warbler\\Wilson_Warbler_0025_175859.jpg",
+  "width": 300,
+  "height": 300
+}

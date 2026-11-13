@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.3974111111111111,
+  "components_ge30px": 1,
+  "configuration_iou": 0.4185955495918596,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fe0cc19e4a97ebedc3faa6ef4ff89cb47faa88bba774cbcf17ffd5d029bbc59b",
+  "source_relative": "109.American_Redstart\\American_Redstart_0058_103082.jpg",
+  "width": 300,
+  "height": 300
+}

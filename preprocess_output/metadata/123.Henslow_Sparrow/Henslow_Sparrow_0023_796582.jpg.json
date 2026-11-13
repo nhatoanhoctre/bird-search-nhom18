@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.4941888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.438054389077272,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0a4427cc654a423486c8e635e996da5958d1150ae148c1d61cbb017639b3ea64",
+  "source_relative": "123.Henslow_Sparrow\\Henslow_Sparrow_0023_796582.jpg",
+  "width": 300,
+  "height": 300
+}

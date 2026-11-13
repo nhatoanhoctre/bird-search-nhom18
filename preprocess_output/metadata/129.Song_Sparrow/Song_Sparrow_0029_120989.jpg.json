@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.09822222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.997737556561086,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "9a0bad71ee5dc8980d87f0542ea7bd631e22ee4ddc343bf6a9710e1d56e99ef2",
+  "source_relative": "129.Song_Sparrow\\Song_Sparrow_0029_120989.jpg",
+  "width": 300,
+  "height": 300
+}

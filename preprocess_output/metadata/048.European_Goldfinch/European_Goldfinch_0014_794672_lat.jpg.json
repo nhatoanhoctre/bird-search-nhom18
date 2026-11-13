@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.20127777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9788137931034483,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "da729965db8a2d8c9c81d2700fc38b323f488d8908843aaef2cc013fafb70e4f",
+  "source_relative": "048.European_Goldfinch\\European_Goldfinch_0014_794672_lat.jpg",
+  "width": 300,
+  "height": 300
+}

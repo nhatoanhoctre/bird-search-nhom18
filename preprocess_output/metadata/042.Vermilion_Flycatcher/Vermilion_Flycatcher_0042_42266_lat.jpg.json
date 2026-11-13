@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.20216666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9850508381423468,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0d28bc7bc4f3f8f0b48d4c1f7c9f8bc9f7a1cfc0c47f349ef8bbd7432e2f8863",
+  "source_relative": "042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0042_42266_lat.jpg",
+  "width": 300,
+  "height": 300
+}

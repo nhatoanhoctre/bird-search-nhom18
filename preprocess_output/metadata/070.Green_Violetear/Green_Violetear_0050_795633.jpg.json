@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "fragmented_mask"
+  ],
+  "foreground_ratio": 0.22644444444444445,
+  "components_ge30px": 5,
+  "configuration_iou": 0.9920062772791918,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "f831ed54593e3b5371755d25d96e6078441e0f6e172f374d7e4681e8b2171728",
+  "source_relative": "070.Green_Violetear\\Green_Violetear_0050_795633.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.6679555555555555,
+  "components_ge30px": 1,
+  "configuration_iou": 0.3769780585106383,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b05f357306db13a22400bc0a5cd887b34cbeefc065d5fcc960f6808249df4d1a",
+  "source_relative": "095.Baltimore_Oriole\\Baltimore_Oriole_0104_86979.jpg",
+  "width": 300,
+  "height": 300
+}

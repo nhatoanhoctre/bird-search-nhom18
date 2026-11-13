@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.20196666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.883980635933546,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "1d0cc12ded8fed0882818cf4b1b2b9629b612d09ad094d4d823186d89ce2ad2d",
+  "source_relative": "081.Pied_Kingfisher\\Pied_Kingfisher_0106_71404.jpg",
+  "width": 300,
+  "height": 300
+}

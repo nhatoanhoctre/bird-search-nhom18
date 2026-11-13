@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.27834444444444445,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9768110157653163,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "e8517d44973abd09e984f1843ff6051dbe4931304c3ca2c75f23f47b59c50e15",
+  "source_relative": "061.Heermann_Gull\\Heermann_Gull_0112_45748.jpg",
+  "width": 300,
+  "height": 300
+}

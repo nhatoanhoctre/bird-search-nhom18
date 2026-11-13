@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2455,
+  "components_ge30px": 1,
+  "configuration_iou": 0.99365864627839,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "8134335e2343521d484861a02d143728d5354c46f7981fb84e8770ff41b110d9",
+  "source_relative": "017.Cardinal\\Cardinal_0040_17477.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.26376666666666665,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9661483303456039,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "1f2b5e6463698fd7faee4522fc60a70d99b3ccd3786d6adbf82d5c2c924536ce",
+  "source_relative": "182.Yellow_Warbler\\Yellow_Warbler_0020_176364_lat.jpg",
+  "width": 300,
+  "height": 300
+}

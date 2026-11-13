@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.12588888888888888,
+  "components_ge30px": 1,
+  "configuration_iou": 0.5232289646254733,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "bc1d1afa44f15b85f47a9d6223338c891b5db86ad5d2b4ec674198be7aff1c42",
+  "source_relative": "104.American_Pipit\\American_Pipit_0058_100218.jpg",
+  "width": 300,
+  "height": 300
+}

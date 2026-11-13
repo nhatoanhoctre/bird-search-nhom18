@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.09176666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.993623676612127,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fc200eb25f54df7a574917c75d6020628b9f33615ae51d4b1fcc4c1afc0d802f",
+  "source_relative": "186.Cedar_Waxwing\\Cedar_Waxwing_0075_179114.jpg",
+  "width": 300,
+  "height": 300
+}

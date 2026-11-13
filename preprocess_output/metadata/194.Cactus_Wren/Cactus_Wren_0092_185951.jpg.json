@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.32324444444444445,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9989693555036416,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "2371466bf67bd06de45cb94d0ea9581ec40278b2c85d6ff495af98f91d0fd27b",
+  "source_relative": "194.Cactus_Wren\\Cactus_Wren_0092_185951.jpg",
+  "width": 300,
+  "height": 300
+}

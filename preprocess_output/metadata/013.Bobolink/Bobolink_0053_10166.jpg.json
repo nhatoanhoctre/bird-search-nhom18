@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.1292,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9318801089918256,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fd135120cf7beac6d2f06b01739a4d41ae8494813a14800aedf422722a980a86",
+  "source_relative": "013.Bobolink\\Bobolink_0053_10166.jpg",
+  "width": 300,
+  "height": 300
+}

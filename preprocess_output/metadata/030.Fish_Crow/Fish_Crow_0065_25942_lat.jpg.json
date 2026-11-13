@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.21774444444444443,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9092292861129433,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "8d61780aee5ea015741e21497f03a068986c597926a9e2ef400d4a97cc43ef88",
+  "source_relative": "030.Fish_Crow\\Fish_Crow_0065_25942_lat.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.1859888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9814517567326556,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "1b2feefe6c50dedb4bf3e50f83e5ca1308ed3b0a7fe5ac78965019f9f8e97a20",
+  "source_relative": "179.Tennessee_Warbler\\Tennessee_Warbler_0074_175058.jpg",
+  "width": 300,
+  "height": 300
+}

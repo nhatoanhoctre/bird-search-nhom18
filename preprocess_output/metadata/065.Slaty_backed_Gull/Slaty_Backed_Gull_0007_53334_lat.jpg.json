@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2252,
+  "components_ge30px": 1,
+  "configuration_iou": 0.99364719787255,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "39079726f498bc495414a2f6a6bd94088626b74b9c9608a71eacfd311b3fdce1",
+  "source_relative": "065.Slaty_backed_Gull\\Slaty_Backed_Gull_0007_53334_lat.jpg",
+  "width": 300,
+  "height": 300
+}

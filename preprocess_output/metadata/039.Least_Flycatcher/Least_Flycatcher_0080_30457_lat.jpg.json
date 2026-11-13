@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2823777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9998032967465282,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b2ab45ff8a20e38fbfc44d67e74318641cdc41654a2e03713645355846aeefbd",
+  "source_relative": "039.Least_Flycatcher\\Least_Flycatcher_0080_30457_lat.jpg",
+  "width": 300,
+  "height": 300
+}

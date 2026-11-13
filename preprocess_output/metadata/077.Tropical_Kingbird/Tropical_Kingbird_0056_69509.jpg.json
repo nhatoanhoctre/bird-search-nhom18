@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.1806888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9992008360484417,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "4fa2f5c6f4e1fe7de631d609c9c2e24a107cdfcc0e326f211cb6ad9d5192b438",
+  "source_relative": "077.Tropical_Kingbird\\Tropical_Kingbird_0056_69509.jpg",
+  "width": 300,
+  "height": 300
+}

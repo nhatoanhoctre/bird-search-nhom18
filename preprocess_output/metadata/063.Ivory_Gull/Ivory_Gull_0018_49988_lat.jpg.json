@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2551777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9533796588755528,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "58856234be0962250474d689720fd6c27b4fc4c30ea4c4520276ae984d6cc77a",
+  "source_relative": "063.Ivory_Gull\\Ivory_Gull_0018_49988_lat.jpg",
+  "width": 300,
+  "height": 300
+}

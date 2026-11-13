@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.1899111111111111,
+  "components_ge30px": 2,
+  "configuration_iou": 0.8228726788916527,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "48776ee9af0207d68be779f789d47dcae8f439c8feded6aefb19a8520df7450e",
+  "source_relative": "124.Le_Conte_Sparrow\\Le_Conte_Sparrow_0089_795154.jpg",
+  "width": 300,
+  "height": 300
+}

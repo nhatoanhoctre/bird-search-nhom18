@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.31687777777777776,
+  "components_ge30px": 1,
+  "configuration_iou": 0.7279291789619857,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "250200540b9036b659ed1a84ea06722b54418d2baad7516bb78a6810a166f131",
+  "source_relative": "108.White_necked_Raven\\White_Necked_Raven_0029_797349.jpg",
+  "width": 300,
+  "height": 300
+}

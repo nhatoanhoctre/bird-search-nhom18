@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.3144,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9966875748819508,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "db745162a0ecdee4d86f12b8e5e3758ba5f33639344211aeb489e1ae6726ee3c",
+  "source_relative": "076.Dark_eyed_Junco\\Dark_Eyed_Junco_0048_66981.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.12652222222222223,
+  "components_ge30px": 1,
+  "configuration_iou": 0.998859649122807,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ac255e00473e46ab204cc78f0b15d5683c56d7bcf444d005e22bb9e977fccbdd",
+  "source_relative": "117.Clay_colored_Sparrow\\Clay_Colored_Sparrow_0029_110720.jpg",
+  "width": 300,
+  "height": 300
+}

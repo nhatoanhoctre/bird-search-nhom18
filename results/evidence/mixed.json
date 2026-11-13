@@ -1,0 +1,102 @@
+{
+  "query_path": "dataset/093.Clark_Nutcracker/Clark_Nutcracker_0047_85630.jpg",
+  "query_id": 508,
+  "label": "093.Clark_Nutcracker",
+  "results": [
+    {
+      "rank": 1,
+      "image_id": 506,
+      "path": "dataset/093.Clark_Nutcracker/Clark_Nutcracker_0011_85698.jpg",
+      "label": "093.Clark_Nutcracker",
+      "similarity": 0.9939582861035341,
+      "distance": 0.006041713896465906,
+      "contributions": {
+        "Màu sắc": 0.9748238878451907,
+        "Kết cấu": 0.009654918138120104,
+        "Hình dạng": 0.00933653843803849,
+        "Không gian": 0.00014294168218506148
+      }
+    },
+    {
+      "rank": 2,
+      "image_id": 11,
+      "path": "dataset/007.Parakeet_Auklet/Parakeet_Auklet_0055_795963.jpg",
+      "label": "007.Parakeet_Auklet",
+      "similarity": 0.9933610914634077,
+      "distance": 0.006638908536592325,
+      "contributions": {
+        "Màu sắc": 0.971200150986719,
+        "Kết cấu": 0.012755221074182796,
+        "Hình dạng": 0.009289423650929598,
+        "Không gian": 0.00011629575157638112
+      }
+    },
+    {
+      "rank": 3,
+      "image_id": 509,
+      "path": "dataset/093.Clark_Nutcracker/Clark_Nutcracker_0062_85464.jpg",
+      "label": "093.Clark_Nutcracker",
+      "similarity": 0.9933427770294594,
+      "distance": 0.0066572229705406105,
+      "contributions": {
+        "Màu sắc": 0.9779496642781699,
+        "Kết cấu": 0.009686179161889465,
+        "Hình dạng": 0.0055696286271906025,
+        "Không gian": 0.00013730496220856194
+      }
+    },
+    {
+      "rank": 4,
+      "image_id": 312,
+      "path": "dataset/061.Heermann_Gull/Heermann_Gull_0073_45714.jpg",
+      "label": "061.Heermann_Gull",
+      "similarity": 0.9920801423506224,
+      "distance": 0.007919857649377637,
+      "contributions": {
+        "Màu sắc": 0.9726116120491155,
+        "Kết cấu": 0.009571386380176825,
+        "Hình dạng": 0.009741135521433755,
+        "Không gian": 0.00015600839989630605
+      }
+    },
+    {
+      "rank": 5,
+      "image_id": 6,
+      "path": "dataset/004.Groove_billed_Ani/Groove_Billed_Ani_0053_1672.jpg",
+      "label": "004.Groove_billed_Ani",
+      "similarity": 0.9920638585354354,
+      "distance": 0.007936141464564561,
+      "contributions": {
+        "Màu sắc": 0.9769327760127762,
+        "Kết cấu": 0.009330771146769806,
+        "Hình dạng": 0.005684643232338156,
+        "Không gian": 0.00011566814355115714
+      }
+    }
+  ],
+  "search_seconds": 0.001828399999794783,
+  "relevant_in_gallery": 15,
+  "P1": 1.0,
+  "P5": 0.4,
+  "R5": 0.13333333333333333,
+  "AP5": 0.3333333333333333,
+  "case": "mixed",
+  "dimension": 1460,
+  "norm": 0.9999999999999998,
+  "gallery_size": 891,
+  "first_values": [
+    0.00028339698291303736,
+    0.0005475634562712615,
+    0.0001777014755102668,
+    4.872693022535387e-05,
+    1.2434765576796538e-05,
+    1.8362967770385583e-05,
+    3.036396245496829e-06,
+    1.5904932714507199e-06,
+    4.193118624733716e-06,
+    1.445902974046109e-07,
+    9.253779033895098e-06,
+    1.0121320818322764e-06
+  ],
+  "protocol": "held_out_cached_vector"
+}

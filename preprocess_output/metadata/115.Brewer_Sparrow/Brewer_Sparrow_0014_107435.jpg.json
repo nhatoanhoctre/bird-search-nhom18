@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.3042666666666667,
+  "components_ge30px": 1,
+  "configuration_iou": 0.6479037550127598,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "07ff7edc9ea076f303d685c1e3941715236e45da877f8a68fe097642da313d3a",
+  "source_relative": "115.Brewer_Sparrow\\Brewer_Sparrow_0014_107435.jpg",
+  "width": 300,
+  "height": 300
+}

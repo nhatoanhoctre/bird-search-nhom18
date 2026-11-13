@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.19112222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9888430472427219,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "dc8774262c822e643f3751c0f9fe99a587bca0b76a0d771a0570a19f07044b30",
+  "source_relative": "133.White_throated_Sparrow\\White_Throated_Sparrow_0110_128838.jpg",
+  "width": 300,
+  "height": 300
+}

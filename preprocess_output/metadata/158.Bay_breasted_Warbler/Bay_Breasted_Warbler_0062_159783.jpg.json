@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.1736111111111111,
+  "components_ge30px": 3,
+  "configuration_iou": 0.8233376095787899,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d21813b25f254556973ebc57a92508f476c65f439be3749a1b283aae34d2c2fb",
+  "source_relative": "158.Bay_breasted_Warbler\\Bay_Breasted_Warbler_0062_159783.jpg",
+  "width": 300,
+  "height": 300
+}

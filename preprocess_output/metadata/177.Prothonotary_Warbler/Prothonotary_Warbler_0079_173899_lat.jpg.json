@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.16786666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9951770613107822,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "040ccebdfa00c16859b73a639ccadfe18c3c6e914831e4ef7f02f11b0787e8c4",
+  "source_relative": "177.Prothonotary_Warbler\\Prothonotary_Warbler_0079_173899_lat.jpg",
+  "width": 300,
+  "height": 300
+}

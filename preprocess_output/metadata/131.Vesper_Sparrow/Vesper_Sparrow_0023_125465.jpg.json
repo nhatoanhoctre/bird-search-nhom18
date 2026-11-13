@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.16102222222222223,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9118648341949313,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0ce0033fd00cd4af1fd6600902100cb76712a47d588db7b8892c5a4f7f0f9dfa",
+  "source_relative": "131.Vesper_Sparrow\\Vesper_Sparrow_0023_125465.jpg",
+  "width": 300,
+  "height": 300
+}

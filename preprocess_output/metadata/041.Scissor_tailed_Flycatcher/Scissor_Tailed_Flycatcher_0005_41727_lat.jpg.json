@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.27707777777777776,
+  "components_ge30px": 3,
+  "configuration_iou": 0.7861923566026371,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "2e97112b3cccd9ec0a3aa6ceded01794ef8a7bd537c2d28c9531ce0000e690e1",
+  "source_relative": "041.Scissor_tailed_Flycatcher\\Scissor_Tailed_Flycatcher_0005_41727_lat.jpg",
+  "width": 300,
+  "height": 300
+}

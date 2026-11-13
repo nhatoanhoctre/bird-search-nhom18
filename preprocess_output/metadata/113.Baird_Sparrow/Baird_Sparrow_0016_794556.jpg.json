@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.20528888888888888,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9998917514613552,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d65455a0be1e3e6cc87148c6e6885e378f099c77bfadf84423cb6e0f701cb04a",
+  "source_relative": "113.Baird_Sparrow\\Baird_Sparrow_0016_794556.jpg",
+  "width": 300,
+  "height": 300
+}

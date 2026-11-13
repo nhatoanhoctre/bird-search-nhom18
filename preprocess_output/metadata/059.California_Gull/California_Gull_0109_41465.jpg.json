@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.18233333333333332,
+  "components_ge30px": 2,
+  "configuration_iou": 0.48363902260678815,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ee824763d920dbc043db7f428638f8f173f891f72fe6bf0f92a871696bffb96f",
+  "source_relative": "059.California_Gull\\California_Gull_0109_41465.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.3348333333333333,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9427983675636219,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fdda2b79faae0aa40d3bc507322961280ff72824a511accc427ca34bc4858d14",
+  "source_relative": "004.Groove_billed_Ani\\Groove_Billed_Ani_0085_1612.jpg",
+  "width": 300,
+  "height": 300
+}

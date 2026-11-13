@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.15918888888888888,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9905206663413955,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "4867b4aa767faa64847bce58b9a47de7d203e1df466803c4ea8f5cb95339f1e2",
+  "source_relative": "091.Mockingbird\\Mockingbird_0019_81296.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.13827777777777778,
+  "components_ge30px": 3,
+  "configuration_iou": 0.9977551511264331,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "103f38a4253f0f158bac491edc68583d2213a2d1d1f2276f124bfa3f7eec8e67",
+  "source_relative": "026.Bronzed_Cowbird\\Bronzed_Cowbird_0018_24140.jpg",
+  "width": 300,
+  "height": 300
+}

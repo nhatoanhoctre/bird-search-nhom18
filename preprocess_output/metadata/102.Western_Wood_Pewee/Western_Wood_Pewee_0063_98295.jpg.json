@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2240111111111111,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9647583643122677,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "9e8c14d79cf5bffdcd44800e6b8fbfe720c8ca98cae7862c4a6fbd874591c1c8",
+  "source_relative": "102.Western_Wood_Pewee\\Western_Wood_Pewee_0063_98295.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.12128888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9966163694558756,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "e0c3a57cc6bbf7d4622a5e4667d06611acc042833d11f71a98f07b17495e04ed",
+  "source_relative": "097.Orchard_Oriole\\Orchard_Oriole_0060_91536.jpg",
+  "width": 300,
+  "height": 300
+}

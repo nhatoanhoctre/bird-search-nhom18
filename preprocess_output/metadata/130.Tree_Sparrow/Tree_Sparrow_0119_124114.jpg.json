@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.6171333333333333,
+  "components_ge30px": 1,
+  "configuration_iou": 0.41502236957025473,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a44dbd7021bc357afe306498d8b7fd7331b7166973e24c3c4ac7ff13612d743f",
+  "source_relative": "130.Tree_Sparrow\\Tree_Sparrow_0119_124114.jpg",
+  "width": 300,
+  "height": 300
+}

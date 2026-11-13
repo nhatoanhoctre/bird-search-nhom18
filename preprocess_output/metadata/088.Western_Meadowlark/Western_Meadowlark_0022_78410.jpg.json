@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.20586666666666667,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9811702127659574,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "df1129332165af7f9f67eb5f62148a6272063d6365034d291e18a24658ab9ea3",
+  "source_relative": "088.Western_Meadowlark\\Western_Meadowlark_0022_78410.jpg",
+  "width": 300,
+  "height": 300
+}

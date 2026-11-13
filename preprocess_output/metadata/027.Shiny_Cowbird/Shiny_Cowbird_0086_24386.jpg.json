@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.042777777777777776,
+  "components_ge30px": 1,
+  "configuration_iou": 0.0,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0c462f35936a3d48047f779f29cdf26cc5c093dae7394ec405aa40652f54dc9e",
+  "source_relative": "027.Shiny_Cowbird\\Shiny_Cowbird_0086_24386.jpg",
+  "width": 300,
+  "height": 300
+}

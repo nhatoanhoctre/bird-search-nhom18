@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2427777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9917257142857143,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "7f382d120114cab4c2f28f750e1a0db97cbde5e6662c1947f2e6cc416687ba65",
+  "source_relative": "116.Chipping_Sparrow\\Chipping_Sparrow_0025_108653.jpg",
+  "width": 300,
+  "height": 300
+}

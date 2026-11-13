@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.24882222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9757535164099129,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d2b8ea6e63e5aeb06ddb42e3c2ade7584ad948ac2536fcc639e99f55fcf07169",
+  "source_relative": "121.Grasshopper_Sparrow\\Grasshopper_Sparrow_0120_116021.jpg",
+  "width": 300,
+  "height": 300
+}

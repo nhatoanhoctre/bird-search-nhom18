@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.25137777777777776,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9982776894541601,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "5b2e2355ca7e9afa447af273c53546240f9cb7eedbde80262a9461da0e3d053e",
+  "source_relative": "195.Carolina_Wren\\Carolina_Wren_0068_186830.jpg",
+  "width": 300,
+  "height": 300
+}

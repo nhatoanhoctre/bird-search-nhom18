@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.21215555555555554,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9513012515054721,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "5f5da8bbf1f85d53f18136a1f232c3138ce7751ba7069b0e882232b4995eec20",
+  "source_relative": "049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0024_33393.jpg",
+  "width": 300,
+  "height": 300
+}

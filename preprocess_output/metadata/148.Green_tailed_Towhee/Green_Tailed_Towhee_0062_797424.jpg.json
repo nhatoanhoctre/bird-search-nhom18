@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "small_foreground"
+  ],
+  "foreground_ratio": 0.004622222222222222,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9831730769230769,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "06eb6f75df7de22fbd4a3b8c272625926224f1b8c802b78740672e734431b53b",
+  "source_relative": "148.Green_tailed_Towhee\\Green_Tailed_Towhee_0062_797424.jpg",
+  "width": 300,
+  "height": 300
+}

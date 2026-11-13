@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.08406666666666666,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9916109581858698,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "16b6d74a2ee6db2d37b8e7983d4923ee5d2d479a55e2e27ed08c10dffefb6180",
+  "source_relative": "110.Geococcyx\\Geococcyx_0106_104216.jpg",
+  "width": 300,
+  "height": 300
+}

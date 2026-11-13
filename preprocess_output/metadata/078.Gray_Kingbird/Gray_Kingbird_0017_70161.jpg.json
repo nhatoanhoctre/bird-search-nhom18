@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.19613333333333333,
+  "components_ge30px": 2,
+  "configuration_iou": 0.989884719710669,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "6b650efb4434227c182ddd8b254f6530e2eb398075420713b4463971542a69b0",
+  "source_relative": "078.Gray_Kingbird\\Gray_Kingbird_0017_70161.jpg",
+  "width": 300,
+  "height": 300
+}

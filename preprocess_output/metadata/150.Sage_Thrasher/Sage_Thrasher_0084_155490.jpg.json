@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.12776666666666667,
+  "components_ge30px": 2,
+  "configuration_iou": 0.9763833233864779,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "b78a3ccb7136039318d709d16196d9d6e85fc871e47abd3ef3aa1a2e54eefc2b",
+  "source_relative": "150.Sage_Thrasher\\Sage_Thrasher_0084_155490.jpg",
+  "width": 300,
+  "height": 300
+}

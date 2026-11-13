@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.16568888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9987942929868042,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "6f2a33c3ddba429991da9b95e8281f9f201e4df42e0b50527676d8457eafc7c6",
+  "source_relative": "136.Barn_Swallow\\Barn_Swallow_0006_131315.jpg",
+  "width": 300,
+  "height": 300
+}

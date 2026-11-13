@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.1764888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9651714077315828,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fb9960a2bdc041902e68e0c0586527b1fb68d51f40f89c5763d45a40c727f056",
+  "source_relative": "140.Summer_Tanager\\Summer_Tanager_0030_139210_lat.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.2590777777777778,
+  "components_ge30px": 2,
+  "configuration_iou": 0.815696007531345,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a5b616150d5b19e9f764977ccac43682754112d0f33adf38cfe5e1b2a778adc6",
+  "source_relative": "170.Mourning_Warbler\\Mourning_Warbler_0054_795387_lat.jpg",
+  "width": 300,
+  "height": 300
+}

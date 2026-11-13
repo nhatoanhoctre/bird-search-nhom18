@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.3005111111111111,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9739400436180831,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "269112d3d98583d76c72311aaffce0581389dc6141361c5402adcfb168bfad90",
+  "source_relative": "035.Purple_Finch\\Purple_Finch_0088_28076.jpg",
+  "width": 300,
+  "height": 300
+}

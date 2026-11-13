@@ -1,0 +1,102 @@
+{
+  "query_path": "dataset/007.Parakeet_Auklet/Parakeet_Auklet_0080_795965.jpg",
+  "query_id": 12,
+  "label": "007.Parakeet_Auklet",
+  "results": [
+    {
+      "rank": 1,
+      "image_id": 431,
+      "path": "dataset/079.Belted_Kingfisher/Belted_Kingfisher_0009_70536_lat.jpg",
+      "label": "079.Belted_Kingfisher",
+      "similarity": 0.9947086712283149,
+      "distance": 0.005291328771685144,
+      "contributions": {
+        "Màu sắc": 0.9807152632511973,
+        "Kết cấu": 0.004318652688222874,
+        "Hình dạng": 0.00953516202947104,
+        "Không gian": 0.00013959325942478965
+      }
+    },
+    {
+      "rank": 2,
+      "image_id": 506,
+      "path": "dataset/093.Clark_Nutcracker/Clark_Nutcracker_0011_85698.jpg",
+      "label": "093.Clark_Nutcracker",
+      "similarity": 0.9939797811571396,
+      "distance": 0.006020218842860414,
+      "contributions": {
+        "Màu sắc": 0.9789878602268054,
+        "Kết cấu": 0.0059081651862214896,
+        "Hình dạng": 0.008966389613555626,
+        "Không gian": 0.00011736613055793034
+      }
+    },
+    {
+      "rank": 3,
+      "image_id": 273,
+      "path": "dataset/057.Rose_breasted_Grosbeak/Rose_Breasted_Grosbeak_0051_39798_lat.jpg",
+      "label": "057.Rose_breasted_Grosbeak",
+      "similarity": 0.9931947512083644,
+      "distance": 0.006805248791635576,
+      "contributions": {
+        "Màu sắc": 0.9799961164139552,
+        "Kết cấu": 0.004503925450942674,
+        "Hình dạng": 0.008567873762425824,
+        "Không gian": 0.00012683558104154073
+      }
+    },
+    {
+      "rank": 4,
+      "image_id": 571,
+      "path": "dataset/107.Common_Raven/Common_Raven_0075_102530_lat.jpg",
+      "label": "107.Common_Raven",
+      "similarity": 0.9877812020212755,
+      "distance": 0.012218797978724494,
+      "contributions": {
+        "Màu sắc": 0.9758246828841686,
+        "Kết cấu": 0.006047826685045937,
+        "Hình dạng": 0.005839248758611012,
+        "Không gian": 6.9443693449942e-05
+      }
+    },
+    {
+      "rank": 5,
+      "image_id": 356,
+      "path": "dataset/065.Slaty_backed_Gull/Slaty_Backed_Gull_0020_796012_lat.jpg",
+      "label": "065.Slaty_backed_Gull",
+      "similarity": 0.9877756383954033,
+      "distance": 0.012224361604596723,
+      "contributions": {
+        "Màu sắc": 0.9781665338970935,
+        "Kết cấu": 0.004437164642351004,
+        "Hình dạng": 0.005088265468865107,
+        "Không gian": 8.36743870931325e-05
+      }
+    }
+  ],
+  "search_seconds": 0.0021197999994910788,
+  "relevant_in_gallery": 2,
+  "P1": 0.0,
+  "P5": 0.0,
+  "R5": 0.0,
+  "AP5": 0.0,
+  "case": "hard",
+  "dimension": 1460,
+  "norm": 0.9999999999999999,
+  "gallery_size": 891,
+  "first_values": [
+    0.00028911505729511115,
+    1.0287715277900345e-05,
+    4.53869791672074e-07,
+    4.084828125048666e-06,
+    0.0,
+    9.228685763998839e-06,
+    0.0,
+    0.0,
+    4.9925677083928145e-06,
+    0.0,
+    0.0,
+    1.5128993055735801e-07
+  ],
+  "protocol": "held_out_cached_vector"
+}

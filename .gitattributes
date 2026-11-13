@@ -1,0 +1,2 @@
+# Preserve exact file bytes, including the two Python files verified by SHA-256 in SQLite.
+* -text

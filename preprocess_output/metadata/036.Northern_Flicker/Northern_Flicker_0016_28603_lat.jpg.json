@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "small_foreground"
+  ],
+  "foreground_ratio": 2.2222222222222223e-05,
+  "components_ge30px": 0,
+  "configuration_iou": 1.0,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "37d4f583909c573ac55df1ae47c48f3d2e6cee38b5a77bf39dfc18a36b258781",
+  "source_relative": "036.Northern_Flicker\\Northern_Flicker_0016_28603_lat.jpg",
+  "width": 300,
+  "height": 300
+}

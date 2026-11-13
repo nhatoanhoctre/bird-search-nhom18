@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.14794444444444443,
+  "components_ge30px": 3,
+  "configuration_iou": 0.996996996996997,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d10b58bed71ff53bd2eb3bcd93adceed4f32d1aded3822fed756333ea3f7893f",
+  "source_relative": "073.Blue_Jay\\Blue_Jay_0072_62944.jpg",
+  "width": 300,
+  "height": 300
+}

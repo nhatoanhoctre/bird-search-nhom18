@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.17096666666666666,
+  "components_ge30px": 3,
+  "configuration_iou": 0.9747839084941834,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "68c55d59abb784a0a4373c9bb0673b6a37e545554c1ce6eefa0839fc80e8e912",
+  "source_relative": "111.Loggerhead_Shrike\\Loggerhead_Shrike_0101_105392.jpg",
+  "width": 300,
+  "height": 300
+}

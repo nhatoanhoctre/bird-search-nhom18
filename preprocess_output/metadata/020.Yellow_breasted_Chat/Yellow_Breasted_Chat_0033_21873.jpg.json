@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2621,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9493562928968851,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "16ade73b6930256198c99753952f276b19acb3089c53636408ee6f38fc5cb5a3",
+  "source_relative": "020.Yellow_breasted_Chat\\Yellow_Breasted_Chat_0033_21873.jpg",
+  "width": 300,
+  "height": 300
+}

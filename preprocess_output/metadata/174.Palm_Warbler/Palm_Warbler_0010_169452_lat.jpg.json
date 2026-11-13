@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.16755555555555557,
+  "components_ge30px": 1,
+  "configuration_iou": 0.7644641366467604,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "30dfebe52bcb1752217e516e589888fa9a7223c39d9ace7a2a35050b9c46cc8a",
+  "source_relative": "174.Palm_Warbler\\Palm_Warbler_0010_169452_lat.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.2989222222222222,
+  "components_ge30px": 3,
+  "configuration_iou": 0.47383047707271886,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "2a3761609e751084987e63d74fb3de95c1779b90b368621dd12592f5d51c4251",
+  "source_relative": "080.Green_Kingfisher\\Green_Kingfisher_0018_71189.jpg",
+  "width": 300,
+  "height": 300
+}

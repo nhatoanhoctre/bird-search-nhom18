@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.14407777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9987660985578777,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "15929f17f4d2b0c446e4a6509f5cd4055216533fbd6f7dd245a8d16c0017f754",
+  "source_relative": "107.Common_Raven\\Common_Raven_0079_101100.jpg",
+  "width": 300,
+  "height": 300
+}

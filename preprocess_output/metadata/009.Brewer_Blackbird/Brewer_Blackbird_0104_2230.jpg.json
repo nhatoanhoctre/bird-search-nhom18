@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.17556666666666668,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9916482125909523,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "06168a9aa2f9760e03e5df7001e293e2960fd90d798596f0ccf5d3ea0cd28e58",
+  "source_relative": "009.Brewer_Blackbird\\Brewer_Blackbird_0104_2230.jpg",
+  "width": 300,
+  "height": 300
+}

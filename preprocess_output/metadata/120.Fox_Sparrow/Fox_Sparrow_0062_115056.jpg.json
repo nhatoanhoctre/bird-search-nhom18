@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2628,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9679707833095458,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "3b814e7975bac5635139f38fbf49c310702f61c0ed34f847c9cff4ac2c523523",
+  "source_relative": "120.Fox_Sparrow\\Fox_Sparrow_0062_115056.jpg",
+  "width": 300,
+  "height": 300
+}

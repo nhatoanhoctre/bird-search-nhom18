@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.22143333333333334,
+  "components_ge30px": 1,
+  "configuration_iou": 0.992988782051282,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c5a3a3923ba79685916158e21419e7d0977165be0fb904d42ba56cbc60c3a848",
+  "source_relative": "007.Parakeet_Auklet\\Parakeet_Auklet_0055_795963.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.5782,
+  "components_ge30px": 1,
+  "configuration_iou": 0.6358238210538453,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a613893869eb5be3c361cac3fa37a2331aa0a55116baf86a312a0fd262bf6378",
+  "source_relative": "139.Scarlet_Tanager\\Scarlet_Tanager_0116_138242_lat.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.16117777777777778,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9949876407580335,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c0193d4b050cad53baf5d999b2b78e82592b722065bcf1646ffb0ade3cdecbf5",
+  "source_relative": "015.Lazuli_Bunting\\Lazuli_Bunting_0030_14986.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.18115555555555554,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9836323957322988,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "f8c9f5144f06e64e3d7afadfcc307ff738f0d58241d6137a9c9ba59a50e5de75",
+  "source_relative": "047.American_Goldfinch\\American_Goldfinch_0022_32111_lat.jpg",
+  "width": 300,
+  "height": 300
+}

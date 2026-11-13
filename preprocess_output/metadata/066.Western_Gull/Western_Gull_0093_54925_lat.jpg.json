@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.24827777777777776,
+  "components_ge30px": 1,
+  "configuration_iou": 0.976804469273743,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a0ede5ffc05ef64c24a1965428a64cd64689db48e4390103172e32db26908bf2",
+  "source_relative": "066.Western_Gull\\Western_Gull_0093_54925_lat.jpg",
+  "width": 300,
+  "height": 300
+}

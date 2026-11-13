@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.25887777777777776,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9872883163417652,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c85e0583588dec99366bf0d6fd8cbcbcdd9b98a58c5dfe2ccf3728dac6046130",
+  "source_relative": "064.Ring_billed_Gull\\Ring_Billed_Gull_0057_51315_lat.jpg",
+  "width": 300,
+  "height": 300
+}

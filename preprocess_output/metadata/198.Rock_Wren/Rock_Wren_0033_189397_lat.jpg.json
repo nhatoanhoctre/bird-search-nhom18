@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.1981888888888889,
+  "components_ge30px": 3,
+  "configuration_iou": 0.9840237681484388,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ee30c1638fb80b685c9a6efe5cf35846c4aed963494b7dc7f876d807bf9cf253",
+  "source_relative": "198.Rock_Wren\\Rock_Wren_0033_189397_lat.jpg",
+  "width": 300,
+  "height": 300
+}

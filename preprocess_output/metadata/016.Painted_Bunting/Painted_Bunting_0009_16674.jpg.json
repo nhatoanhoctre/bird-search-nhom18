@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.27284444444444444,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9986570626297155,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "f896f36a984e6240e3ebea59eaa81f4b7c4b05ada57d80284017eb67e8d350a2",
+  "source_relative": "016.Painted_Bunting\\Painted_Bunting_0009_16674.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.38508888888888887,
+  "components_ge30px": 1,
+  "configuration_iou": 0.7530280309147537,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ad15e76d80ca7ebf296d0b99ce230b6f1fe6f1cd50be65a54ef4e016b039df72",
+  "source_relative": "018.Spotted_Catbird\\Spotted_Catbird_0003_796822.jpg",
+  "width": 300,
+  "height": 300
+}

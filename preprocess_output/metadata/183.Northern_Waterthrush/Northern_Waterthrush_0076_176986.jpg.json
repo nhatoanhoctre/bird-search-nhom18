@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.13123333333333334,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9997459994919989,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "eccdfa345e52c5e67335b8d96f903e263f18f0bfa9ee5e859dc6f91e28caa99d",
+  "source_relative": "183.Northern_Waterthrush\\Northern_Waterthrush_0076_176986.jpg",
+  "width": 300,
+  "height": 300
+}

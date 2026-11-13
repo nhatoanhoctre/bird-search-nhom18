@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.40082222222222225,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9875259875259875,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "c75bab917031ab3e7723e05a784b99800750b071f710e2b78b3b834f15e64cdd",
+  "source_relative": "199.Winter_Wren\\Winter_Wren_0030_190311.jpg",
+  "width": 300,
+  "height": 300
+}

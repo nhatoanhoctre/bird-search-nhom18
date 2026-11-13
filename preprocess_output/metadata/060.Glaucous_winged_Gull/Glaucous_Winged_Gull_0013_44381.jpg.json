@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.20795555555555556,
+  "components_ge30px": 1,
+  "configuration_iou": 0.7642110421430905,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "70e3c8fd7c4098934d5566a96dceaace6cd7643ea52b21493374c4be11cc7d75",
+  "source_relative": "060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0013_44381.jpg",
+  "width": 300,
+  "height": 300
+}

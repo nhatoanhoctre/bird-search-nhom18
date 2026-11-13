@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.19085555555555556,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9952336665891653,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fefb64ef827a6388fb640fc4ac39c5dd91243218cf23ca473122bd44698df68d",
+  "source_relative": "138.Tree_Swallow\\Tree_Swallow_0110_136921_lat.jpg",
+  "width": 300,
+  "height": 300
+}

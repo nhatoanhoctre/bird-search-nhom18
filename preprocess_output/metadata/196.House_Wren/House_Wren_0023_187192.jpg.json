@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.15253333333333333,
+  "components_ge30px": 3,
+  "configuration_iou": 0.9908330301927973,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "bddcfa85b96045e49f7f2c39fc29ee5fc9da0b72867759f310763716e1c392b2",
+  "source_relative": "196.House_Wren\\House_Wren_0023_187192.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.43954444444444446,
+  "components_ge30px": 1,
+  "configuration_iou": 0.26754943186901675,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "984411a45420a1a9ca23b7f1f76bda3fbc5a1229d0e96ad8523d9b8a76f2db41",
+  "source_relative": "082.Ringed_Kingfisher\\Ringed_Kingfisher_0044_72976.jpg",
+  "width": 300,
+  "height": 300
+}

@@ -1,0 +1,17 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "large_foreground",
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.9857888888888889,
+  "components_ge30px": 1,
+  "configuration_iou": 0.23523179405101385,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "acda18f00e1ccc85a03fa1fa3b74336d8c8ede11c16593aefa05b646c6a6ff2c",
+  "source_relative": "038.Great_Crested_Flycatcher\\Great_Crested_Flycatcher_0007_29280.jpg",
+  "width": 300,
+  "height": 300
+}

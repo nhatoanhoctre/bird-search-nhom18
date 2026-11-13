@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.2544666666666667,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9291074077305645,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "fd0c3e687a6c95df85da97249979d4141fe3689f2c9f93e7c9d2390805b25abc",
+  "source_relative": "098.Scott_Oriole\\Scott_Oriole_0017_795832.jpg",
+  "width": 300,
+  "height": 300
+}

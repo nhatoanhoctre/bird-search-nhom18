@@ -1,0 +1,17 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "large_foreground",
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.8846333333333334,
+  "components_ge30px": 1,
+  "configuration_iou": 0.2621108026978485,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "0f1a44b975d13e6ee924632d0babc0334f7f9ab15f6a271e942a1d8218adcb05",
+  "source_relative": "134.Cape_Glossy_Starling\\Cape_Glossy_Starling_0018_129356.jpg",
+  "width": 300,
+  "height": 300
+}

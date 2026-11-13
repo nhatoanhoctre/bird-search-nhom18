@@ -1,0 +1,17 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "large_foreground",
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.9867111111111111,
+  "components_ge30px": 1,
+  "configuration_iou": 0.26878293770550876,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "ba877a08ec258ab0206be6f94dd5e02b49261d2953a8541f9cf4ce2122c2c74d",
+  "source_relative": "079.Belted_Kingfisher\\Belted_Kingfisher_0104_70596.jpg",
+  "width": 300,
+  "height": 300
+}

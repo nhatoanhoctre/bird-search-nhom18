@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.3602444444444444,
+  "components_ge30px": 1,
+  "configuration_iou": 0.8150980634019983,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "d3e78938ec430f0606f6e352b63595dafeb625bd1ae1b1db2da410b1412bd9ae",
+  "source_relative": "043.Yellow_bellied_Flycatcher\\Yellow_Bellied_Flycatcher_0009_795510.jpg",
+  "width": 300,
+  "height": 300
+}

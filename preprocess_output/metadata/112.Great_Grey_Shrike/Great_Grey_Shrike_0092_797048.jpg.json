@@ -1,0 +1,15 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge"
+  ],
+  "foreground_ratio": 0.2937666666666667,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9590377850902077,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "a9e19b82b500647987a442c1dd90d995c410542ff5f27dfcbc629f0b0bc9ac2d",
+  "source_relative": "112.Great_Grey_Shrike\\Great_Grey_Shrike_0092_797048.jpg",
+  "width": 300,
+  "height": 300
+}

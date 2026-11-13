@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.13262222222222222,
+  "components_ge30px": 3,
+  "configuration_iou": 0.013792526958120872,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "889af3080f998070116b4537c0ff0095b39eeaaa7836a37178386688eab186c7",
+  "source_relative": "118.House_Sparrow\\House_Sparrow_0128_110971.jpg",
+  "width": 300,
+  "height": 300
+}

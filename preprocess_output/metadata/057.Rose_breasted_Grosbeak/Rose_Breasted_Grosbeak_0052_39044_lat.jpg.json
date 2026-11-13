@@ -1,0 +1,13 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [],
+  "foreground_ratio": 0.13448888888888888,
+  "components_ge30px": 1,
+  "configuration_iou": 0.9985963173974073,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "43de8ec349dfdc00a7b1e7514d8827e844145c656081c2997367a56c11de17b9",
+  "source_relative": "057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0052_39044_lat.jpg",
+  "width": 300,
+  "height": 300
+}

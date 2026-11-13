@@ -1,0 +1,16 @@
+{
+  "version": "grabcut-300-v1",
+  "flags": [
+    "near_image_edge",
+    "sensitive_to_configuration"
+  ],
+  "foreground_ratio": 0.3858333333333333,
+  "components_ge30px": 1,
+  "configuration_iou": 0.7127965906473163,
+  "reviewed": false,
+  "status": "needs_visual_review",
+  "source_sha256": "088e9bf6a1e71137791edc8c801fbd2420f3128349f1c5447279d746e3eb444c",
+  "source_relative": "103.Sayornis\\Sayornis_0029_99535.jpg",
+  "width": 300,
+  "height": 300
+}
