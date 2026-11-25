@@ -1,0 +1,28 @@
+[
+  {
+    "image_id": 1,
+    "path": "001.Black_footed_Albatross/Black_Footed_Albatross_0046_18.jpg",
+    "original_size": [
+      500,
+      335
+    ],
+    "bbox": [
+      60.0,
+      27.0,
+      325.0,
+      304.0
+    ],
+    "crop_box": [
+      55,
+      0,
+      390,
+      335
+    ],
+    "margin": 0.15,
+    "target_size": [
+      300,
+      300
+    ],
+    "mirrored": false
+  }
+]

@@ -68,3 +68,11 @@ python scripts/evaluate.py
 Luồng dữ liệu: `data/raw` → `data/cropped` → lọc và thống nhất hướng → `dataset` → trích xuất đặc trưng và lưu CSDL. `data/result_grabcut` lưu các ảnh trung gian để kiểm tra; `preprocess_output/masks` và `metadata` là bộ mặt nạ và thông tin mà mã trích xuất sử dụng.
 
 Các ca tốt, trung gian, khó và ngoài loài giữ kết quả thực nghiệm gốc. Xem `results/quantitative_summary.md`; điểm cosine không phải xác suất cùng loài. Ảnh tải lên mới có thể khác về vùng chim và nền so với ảnh đã crop của dataset.
+
+## Kiểm chứng báo cáo ngày 25/11/2026
+
+`results/report_verification.json` lưu kết quả đối chiếu mã nguồn, đường dẫn ảnh, cache, bốn lượt tải thật (QueryID 10–13), kiểm tra web và lần đánh giá chạy lại. Các chỉ số chất lượng vẫn là P@1 = 4,27%, P@5 = 4,79%, R@5 = 3,33%, mAP@5 = 2,68% trên 117 query giữ riêng và gallery 891 ảnh. Thời gian của lượt chạy mới được lưu riêng; các tệp tổng hợp cũ giữ thời gian của lần đo trước.
+
+Trong dataset có 835 cache dùng được, 174 ảnh thiếu metadata tương ứng và 7 cache rỗng bị từ chối. Có thêm 176 cặp mask/metadata lịch sử không khớp tên ảnh hiện tại; chương trình không tự ghép chúng sang ảnh đã đổi tên hoặc lật. Tổng cộng vẫn có 1.008 vector hợp lệ và 8 ảnh bị từ chối. Không cần xóa các bản lịch sử để chạy demo.
+
+QueryID 13 dùng ảnh đã có trong gallery để kiểm tra tìm lại chính ảnh đó; ca này không tham gia phép đánh giá giữ riêng. Bản báo cáo đã đối chiếu nằm trong `docs/Bao_cao_Nhom18_Chuong1_4.docx`.
