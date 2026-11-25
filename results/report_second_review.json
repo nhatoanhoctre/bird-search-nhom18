@@ -1,0 +1,193 @@
+{
+  "checked_at": "2026-11-25",
+  "numeric_tables_checked_against_actual_outputs": [
+    "Bảng 3.3",
+    "Bảng 4.3",
+    "Bảng 4.4",
+    "Bảng 4.6",
+    "Bảng 4.7",
+    "Bảng 4.8",
+    "Bảng 4.5",
+    "Bảng 4.10",
+    "Bảng 4.11",
+    "Bảng 4.12",
+    "Bảng 4.9"
+  ],
+  "all_numeric_comparisons_passed": true,
+  "max_numeric_rounding_tolerance": 5.1e-09,
+  "recomputed_query10_max_cosine_difference": 0.0,
+  "build_seconds_breakdown": {
+    "feature_seconds": 44383.381558800014,
+    "rejected_seconds": 5.482972900004825,
+    "all_build_seconds": 44388.86453170002
+  },
+  "sql_query_results_match": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "tie_break_image_id_verified": true,
+  "windows_custom_checkpoint_rebuild": {
+    "custom_cache_windows_spawn_test": "passed",
+    "workers": 2,
+    "input_images": 2,
+    "valid_vectors": 2,
+    "npy_files_in_requested_cache": 2,
+    "database_integrity": "ok",
+    "algorithms_unchanged": {
+      "feature_extractors.py": "2206cfa19027d9815dd416dc428c10977dee8d37502e56e460c6a85b737ba67d",
+      "bird_preprocess.py": "57dc3ac41ac6df84ce161ada1ddf88dfbc489fed655bb33dd0e48ecab16c1b78"
+    },
+    "source_images": [
+      "dataset/026.Bronzed_Cowbird/Bronzed_Cowbird_0026_796229.jpg",
+      "dataset/004.Groove_billed_Ani/Groove_Billed_Ani_0015_1653_lat.jpg"
+    ]
+  },
+  "main_database_vectors_unchanged": true,
+  "main_database_sha256": "095211aa64dee2d6ff1f62dce7113fe97390ecfe59dd671061a2e8b107b2f48b",
+  "build_summary_sha256": "cc03bd6efee1309984e8e3674297ffd4e058bb4ca025b760e9982e131985ebb5",
+  "recomputed_feature_examples": [
+    {
+      "name": "bronzed",
+      "raw_norm": 240.35948076255605,
+      "foreground_pixels": 19001,
+      "values": [
+        {
+          "index": 0,
+          "raw": 0.09446871217304352,
+          "normalized": 0.00039303093796564796
+        },
+        {
+          "index": 192,
+          "raw": 80.87948002736698,
+          "normalized": 0.33649382071708417
+        },
+        {
+          "index": 198,
+          "raw": 47.96873848744803,
+          "normalized": 0.1995708192381848
+        },
+        {
+          "index": 210,
+          "raw": 0.032103573496131785,
+          "normalized": 0.0001335648312863762
+        },
+        {
+          "index": 229,
+          "raw": 0.78853424765427,
+          "normalized": 0.003280645494625775
+        },
+        {
+          "index": 233,
+          "raw": 4.263232998885223,
+          "normalized": 0.017736903846521216
+        },
+        {
+          "index": 245,
+          "raw": 0.008278725082380829,
+          "normalized": 3.4443097713957594e-05
+        },
+        {
+          "index": 325,
+          "raw": 1.0,
+          "normalized": 0.004160435015200712
+        },
+        {
+          "index": 389,
+          "raw": 2.967729507275024,
+          "normalized": 0.012347045757711365
+        },
+        {
+          "index": 396,
+          "raw": 0.2111222222222222,
+          "normalized": 0.000878360285820319
+        },
+        {
+          "index": 592,
+          "raw": 0.23564629050134545,
+          "normalized": 0.0009803910782039565
+        },
+        {
+          "index": 916,
+          "raw": 0.42836778332145403,
+          "normalized": 0.0017821963251144887
+        }
+      ]
+    },
+    {
+      "name": "landscape",
+      "raw_norm": 335.8966205947577,
+      "foreground_pixels": 20979,
+      "values": [
+        {
+          "index": 0,
+          "raw": 0.09395109395109395,
+          "normalized": 0.0002797024089874402
+        },
+        {
+          "index": 192,
+          "raw": 88.73935840602508,
+          "normalized": 0.26418651741389393
+        },
+        {
+          "index": 198,
+          "raw": 168.83340483340484,
+          "normalized": 0.502635020663378
+        },
+        {
+          "index": 210,
+          "raw": 0.06916440249773582,
+          "normalized": 0.00020590978967061175
+        },
+        {
+          "index": 229,
+          "raw": 0.7650424387724006,
+          "normalized": 0.0022776127887734416
+        },
+        {
+          "index": 233,
+          "raw": 12.239933110368078,
+          "normalized": 0.03643958396692219
+        },
+        {
+          "index": 245,
+          "raw": 0.006614385375418176,
+          "normalized": 1.9691729448502247e-05
+        },
+        {
+          "index": 325,
+          "raw": 1.0,
+          "normalized": 0.002977106462784124
+        },
+        {
+          "index": 389,
+          "raw": 2.905284623520494,
+          "normalized": 0.008649341628910203
+        },
+        {
+          "index": 396,
+          "raw": 0.2331,
+          "normalized": 0.0006939635164749793
+        },
+        {
+          "index": 592,
+          "raw": 0.043004028732648594,
+          "normalized": 0.0001280275718657223
+        },
+        {
+          "index": 916,
+          "raw": 0.0,
+          "normalized": 0.0
+        }
+      ],
+      "top5_max_abs_error": 0.0
+    }
+  ],
+  "recomputed_mean_group_squared_norm": {
+    "Màu sắc": 0.9750248907419152,
+    "Kết cấu": 0.01595673006219784,
+    "Hình dạng": 0.008838432557255312,
+    "Không gian": 0.0001799466386315264
+  }
+}

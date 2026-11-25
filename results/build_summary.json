@@ -1,0 +1,95 @@
+{
+  "input": 1016,
+  "success": 1008,
+  "rejected": [
+    {
+      "path": "dataset/088.Western_Meadowlark/Western_Meadowlark_0014_78421.jpg",
+      "label": "088.Western_Meadowlark",
+      "sha256": "8d63acf547133961f1ccece7ac2a430a41ff120a892c1c5e083f274dddb9736c",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.027823000000353204
+    },
+    {
+      "path": "dataset/104.American_Pipit/American_Pipit_0091_100276.jpg",
+      "label": "104.American_Pipit",
+      "sha256": "9a3f551761649494edb0281e76029b0f4cb4e8fc6dbc88942e72974b3c800830",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.0519339000020409
+    },
+    {
+      "path": "dataset/113.Baird_Sparrow/Baird_Sparrow_0018_794584.jpg",
+      "label": "113.Baird_Sparrow",
+      "sha256": "da547a682476faa9012f5904938190855fd7fbf9d0323288b7c138597a372574",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.03555100000085076
+    },
+    {
+      "path": "dataset/118.House_Sparrow/House_Sparrow_0074_111997_lat.jpg",
+      "label": "118.House_Sparrow",
+      "sha256": "7e88a905a10d200b3f33a9b3ab1bd108d6c06808fa6a5340fe91164c257b756f",
+      "status": "rejected",
+      "error": "GrabCut found no foreground; correct the mask before extraction",
+      "seconds": 5.117763499998546
+    },
+    {
+      "path": "dataset/150.Sage_Thrasher/Sage_Thrasher_0003_155479.jpg",
+      "label": "150.Sage_Thrasher",
+      "sha256": "295134a5e633021dbd061d53f52e76d88b2c355cd0ccf56ceadd502359b05c0d",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.03912119999949937
+    },
+    {
+      "path": "dataset/150.Sage_Thrasher/Sage_Thrasher_0050_155475.jpg",
+      "label": "150.Sage_Thrasher",
+      "sha256": "19e193fe7169db4405507d6c1bb5e3c6cc92568d170bf0ec2d40fecc960b6641",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.03699680000136141
+    },
+    {
+      "path": "dataset/174.Palm_Warbler/Palm_Warbler_0028_169670_lat.jpg",
+      "label": "174.Palm_Warbler",
+      "sha256": "087cfa0b3df2fcc4dc4239d989e9ea9a626861e85485c8170c737152931d06e8",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.03142330000264337
+    },
+    {
+      "path": "dataset/198.Rock_Wren/Rock_Wren_0040_189159_lat.jpg",
+      "label": "198.Rock_Wren",
+      "sha256": "0df253e36fd22eb7f27fa8d1a32adb2ae60f59cc466ae30902e71590b08e3676",
+      "status": "rejected",
+      "error": "Missing, invalid or empty mask; review it before feature extraction",
+      "seconds": 0.14236019999952987
+    }
+  ],
+  "elapsed_wall_seconds": 3664.106359399997,
+  "sum_extraction_seconds": 44388.86453170002,
+  "configuration": {
+    "image_size": 300,
+    "groups": [
+      210,
+      179,
+      527,
+      544
+    ],
+    "normalization": "L2 of concatenated vector",
+    "similarity": "cosine",
+    "PCA": false,
+    "FAISS": false,
+    "versions": {
+      "python": "3.12.14",
+      "numpy": "2.5.4",
+      "opencv": "5.0.0",
+      "scipy": "1.18.1",
+      "scikit_image": "0.26.0"
+    }
+  },
+  "database": "database/birds.sqlite3",
+  "extractor_sha256": "2206cfa19027d9815dd416dc428c10977dee8d37502e56e460c6a85b737ba67d",
+  "database_bytes": 12746752
+}

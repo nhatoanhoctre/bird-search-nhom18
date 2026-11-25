@@ -17,6 +17,11 @@ SOURCE = DATASET
 
 def digest(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
+def initialize_worker(cache_directory):
+    # Windows starts a fresh interpreter for each worker; propagate the CLI path.
+    global CACHE
+    CACHE = Path(cache_directory)
+
 def extract_one(path):
     import cv2
     cv2.setNumThreads(1)
@@ -95,7 +100,7 @@ def main():
             if r['sha256'] == digest(p): records[str(p)] = r; continue
         todo.append(str(p))
     print(f'INPUT={len(files)} CLASSES={len({p.parent.name for p in files})} RESUME={len(records)}', flush=True)
-    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+    with ProcessPoolExecutor(max_workers=args.workers, initializer=initialize_worker, initargs=(CACHE,)) as pool:
         futures = {pool.submit(extract_one, p): p for p in todo}
         for i, future in enumerate(as_completed(futures), 1):
             records[futures[future]] = future.result()

@@ -76,3 +76,7 @@ Các ca tốt, trung gian, khó và ngoài loài giữ kết quả thực nghi�
 Trong dataset có 835 cache dùng được, 174 ảnh thiếu metadata tương ứng và 7 cache rỗng bị từ chối. Có thêm 176 cặp mask/metadata lịch sử không khớp tên ảnh hiện tại; chương trình không tự ghép chúng sang ảnh đã đổi tên hoặc lật. Tổng cộng vẫn có 1.008 vector hợp lệ và 8 ảnh bị từ chối. Không cần xóa các bản lịch sử để chạy demo.
 
 QueryID 13 dùng ảnh đã có trong gallery để kiểm tra tìm lại chính ảnh đó; ca này không tham gia phép đánh giá giữ riêng. Bản báo cáo đã đối chiếu nằm trong `docs/Bao_cao_Nhom18_Chuong1_4.docx`.
+
+Lần rà soát bổ sung được lưu ở `results/report_second_review.json`: tính lại 11 bảng số liệu, đối chiếu các kết quả với SQLite và kiểm tra xếp hạng khi bằng điểm. `results/build_summary.json` lưu bản ghi xây dựng CSDL ban đầu; 44.388,86 giây cộng dồn gồm 44.383,38 giây của ảnh hợp lệ và 5,48 giây của ảnh bị từ chối.
+
+Lệnh dựng CSDL đã sửa cách truyền thư mục `--cache` tới worker trên Windows. Dựng thử với hai ảnh và hai worker tạo đủ hai vector trong thư mục checkpoint được chỉ định. Hai tệp thuật toán gốc và CSDL demo giữ nguyên.
