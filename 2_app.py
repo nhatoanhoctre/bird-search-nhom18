@@ -25,7 +25,7 @@ def main():
         import bootstrap
         from app import main as start_server
     except ImportError as exc:
-        print(f'Thiếu thư viện: {exc}. Chạy CHAY_DEMO.bat để tạo môi trường và cài requirements.txt.')
+        print(f'Thiếu thư viện: {exc}. Chạy CHAY_DEMO.bat để tạo môi trường và tự cài thư viện.')
         raise SystemExit(3)
     start_server()
 

@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-26",
+  "active_images": 1016,
+  "valid_vectors": 1008,
+  "rejected_images": [
+    [
+      488,
+      "dataset/088.Western_Meadowlark/Western_Meadowlark_0014_78421.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      563,
+      "dataset/104.American_Pipit/American_Pipit_0091_100276.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      611,
+      "dataset/113.Baird_Sparrow/Baird_Sparrow_0018_794584.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      640,
+      "dataset/118.House_Sparrow/House_Sparrow_0074_111997_lat.jpg",
+      "GrabCut found no foreground; correct the mask before extraction"
+    ],
+    [
+      784,
+      "dataset/150.Sage_Thrasher/Sage_Thrasher_0003_155479.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      792,
+      "dataset/150.Sage_Thrasher/Sage_Thrasher_0050_155475.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      871,
+      "dataset/174.Palm_Warbler/Palm_Warbler_0028_169670_lat.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ],
+    [
+      991,
+      "dataset/198.Rock_Wren/Rock_Wren_0040_189159_lat.jpg",
+      "Missing, invalid or empty mask; review it before feature extraction"
+    ]
+  ],
+  "matrix_sha256": "503d406a3d27187584fddcf7a974fe5e55ff1a4de62776521da0e7fe15a41127",
+  "algorithms": {
+    "feature_extractors.py": "2206cfa19027d9815dd416dc428c10977dee8d37502e56e460c6a85b737ba67d",
+    "bird_preprocess.py": "57dc3ac41ac6df84ce161ada1ddf88dfbc489fed655bb33dd0e48ecab16c1b78"
+  },
+  "database_sha256": "095211aa64dee2d6ff1f62dce7113fe97390ecfe59dd671061a2e8b107b2f48b",
+  "cache": {
+    "valid": 835,
+    "missing_metadata": 174,
+    "rejected_cache": 7,
+    "historical_unmatched": 0
+  },
+  "macro_metrics_independently_recomputed": {
+    "P1": 0.042735042735042736,
+    "P5": 0.04786324786324787,
+    "R5": 0.033317500338418016,
+    "AP5": 0.026823361823361824
+  },
+  "queries": 117,
+  "gallery": 891,
+  "canonical_source_overlap": 0,
+  "flask_routes": {
+    "/": 200,
+    "/prepare": 200,
+    "/database": 200,
+    "/health": 200,
+    "/case/good": 200,
+    "/case/mixed": 200,
+    "/case/hard": 200,
+    "/case/unseen": 200,
+    "/case/live": 200
+  },
+  "flask_images_loaded": 30,
+  "integrity_check": "ok",
+  "foreign_key_errors": 0,
+  "cleanup": "Docs, usage guide, standalone dependency list, unused tests and 176 unmatched cache pairs archived outside project. Dependencies installed by CHAY_DEMO.bat. Dataset, valid vectors and original algorithms unchanged.",
+  "original_audits": "report_verification.json and report_second_review.json describe earlier snapshots; any paths of removed test outputs in those logs are historical."
+}

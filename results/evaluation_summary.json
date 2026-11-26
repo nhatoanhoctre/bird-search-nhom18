@@ -1,13 +1,13 @@
 {
   "seed": 42,
+  "total_images": 1016,
+  "rejected_images": 8,
   "valid_images": 1008,
   "valid_classes": 117,
   "gallery_size": 891,
   "gallery_classes": 117,
   "seen_queries": 117,
-  "unseen_labels": [
-    "005.Crested_Auklet"
-  ],
+  "unseen_labels": [],
   "unseen_images_withheld": 0,
   "excluded_image_ids": [
     1,
@@ -134,9 +134,10 @@
     "R5": 0.033317500338418016,
     "AP5": 0.026823361823361824
   },
-  "search_median_ms": 2.0219499983795686,
-  "search_p95_ms": 2.2294900023553055,
+  "search_median_ms": 2.8629500000079133,
+  "search_p95_ms": 3.0032599999913145,
   "feature_matrix_bytes": 11773440,
+  "feature_matrix_sha256": "503d406a3d27187584fddcf7a974fe5e55ff1a4de62776521da0e7fe15a41127",
   "mean_group_squared_norm": {
     "Màu sắc": 0.9750248907419152,
     "Kết cấu": 0.01595673006219784,
@@ -158,12 +159,11 @@
       "file": "Parakeet_Auklet_0080_795965.jpg",
       "label": "007.Parakeet_Auklet",
       "P5": 0.0
-    },
-    "unseen": {
-      "file": "Crested_Auklet_0006_1813.jpg",
-      "label": "005.Crested_Auklet",
-      "P5": null
     }
   },
-  "selection": "good=max P@5; mixed=nearest 0.4; hard=min P@5; external unseen species is evaluated separately"
+  "selection": "good=max P@5; mixed=nearest 0.4; hard=min P@5; external unseen species is evaluated separately",
+  "protocol": "One cached query vector per eligible class; all query IDs excluded from gallery; same-class labels define relevance; macro means; AP denominator=min(5,relevant).",
+  "correct_at_1": 5,
+  "correct_in_top5": 28,
+  "zero_hit_queries": 92
 }
