@@ -5,6 +5,7 @@
 | raw | 11.788 ảnh gốc CUB-200-2011, 200 nhãn, chưa lọc |
 | cropped | 11.774 ảnh sau crop, trước khi lọc và thống nhất hướng |
 | result_grabcut | Ảnh kiểm tra GrabCut đã lưu trong quá trình xử lý, gồm ảnh gốc, mặt nạ và vùng tiền cảnh ghép cạnh nhau |
+| background_removed | Toàn bộ ảnh dataset cuối được xuất PNG nền trong suốt; gồm foreground, masks, previews và manifest.json |
 | annotations | Chú thích CUB để ghép image_id với đường dẫn ảnh và bounding box |
 | demo_queries | Bốn ảnh chọn sẵn để trình bày nhanh |
 | ../dataset | 1.016 ảnh cuối JPEG RGB 300 × 300, thuộc 117 nhãn, dùng để xây dựng CSDL |

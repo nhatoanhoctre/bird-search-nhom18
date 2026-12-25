@@ -1,0 +1,12 @@
+{
+  "dataset_images": 1016,
+  "species": 117,
+  "counts": {
+    "foreground": 1016,
+    "masks": 1016,
+    "previews": 1016
+  },
+  "all_source_hashes_unchanged": true,
+  "errors": [],
+  "verified": true
+}
